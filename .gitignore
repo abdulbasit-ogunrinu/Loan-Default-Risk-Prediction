@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment/secrets
+.env
+.env.*
+*.env
+
+# Raw data (large files - keep out of git; see README for download/source)
+data/raw/*.zip
+data/raw/**/*.csv
+
+# Logs/temp
+*.log
+tmp/
+temp/

@@ -1,0 +1,9 @@
+metric,value
+loans,75496.0
+defaults,9725.0
+default_rate,0.12881
+median_loan_amnt,10000.0
+median_annual_inc,57000.0
+median_dti,14.8
+median_int_rate,12.12
+weighted_avg_int_rate,12.444
